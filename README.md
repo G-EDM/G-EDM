@@ -148,3 +148,33 @@ Paypal: https://www.paypal.com/donate/?hosted_button_id=QP5LHGRUCXXBL
 
 </br>   
 </br>
+
+# Credits to whom credits belong
+
+    Thanks for the support and help to keep the project going.
+
+    @ Tanatara
+    @ 8kate
+    @ Ethan Hall
+    @ Esteban Algar
+    @ 666
+    @ td1640
+    @ Nikolay
+    @ MaIzOr
+    @ DANIEL COLOMBIA
+    @ charlatanshost
+    @ tommygun
+    @ renyklever
+    @ Zenitheus
+    @ gerritv
+    @ cnc
+    @ Shrawan Khatri
+    @ Alex Treseder
+    @ VB
+    @ AndrewS
+    @ TK421
+    @ sarnold04
+    @ AmazER
+
+</br>   
+</br>
